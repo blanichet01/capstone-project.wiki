@@ -11,12 +11,15 @@ Aunque hay muchisimas tiendas online, pienso que cada una de ellas tiene su valo
 Todas las personas mayores de 12 años, pero el foco de mi aplicación va a ser para amas de casa que puedan encontar todo en un solo lugar y sin moverse de casa.
 
 ## ¿Qué aplicaciones e idiomas espera emplear en su diseño?
-### Idioma: Español
-### Aplicaciones: Web responsive
+### Idioma
+Español
+### Aplicaciones
+Web responsive
 
 ## ¿Cuál es su cronograma previsto y los hitos para completar su construcción?
 
 |Tiempo|Actividad|
+|------|---------|
 |1 semana|Backend|
 |1 semana|Frontend|
 |1 semana|Despliegue y documentación|
