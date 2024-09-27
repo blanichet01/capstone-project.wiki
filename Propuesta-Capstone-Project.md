@@ -14,7 +14,12 @@ Todas las personas mayores de 12 años, pero el foco de mi aplicación va a ser 
 ### Idioma
 Español
 ### Aplicaciones
-Web responsive
+
+-Python (Django) Backend
+-Mysql - Base de datos
+-React - Frontend
+-Heroku - Despliegue
+-Github - Versionamiento
 
 ## ¿Cuál es su cronograma previsto y los hitos para completar su construcción?
 
